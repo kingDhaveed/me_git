@@ -1,3 +1,0 @@
-/mnt/c/Users//AppData/Local/Programs/Microsoft VS 
-exit
-sudo ln -s /mnt/c/Users//AppData/Local/Programs/Microsoft
